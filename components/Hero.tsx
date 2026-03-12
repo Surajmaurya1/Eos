@@ -20,24 +20,29 @@ const Hero = () => {
       <div className="absolute inset-0 bg-black/50" />
 
       {/* Content Container */}
-      <div className="relative z-10 flex flex-col items-center text-center px-6 pt-[200px] md:pt-[280px] pb-[102px]">
+      <div className="relative z-10 flex flex-col items-center text-center px-6 pt-[200px] md:pt-[280px] pb-[102px] animate-reveal">
         {/* Badge */}
         <StatusBadge />
 
         <div className="mt-10 flex flex-col items-center gap-10">
           {/* Heading */}
-          <h1 className="text-[36px] md:text-[56px] font-medium leading-[1.28] max-w-[613px] text-gradient">
+          <h1 className="text-[40px] md:text-[72px] font-medium leading-[1.1] max-w-[800px] text-gradient tracking-tight">
             Web3 at the Speed <br className="hidden md:block" /> of Experience
           </h1>
 
           {/* Subtitle */}
-          <div className="flex flex-col items-center gap-6">
-            <p className="text-[15px] font-normal text-white/70 max-w-[680px] leading-relaxed">
-              Powering seamless experiences and real-time connections, EOS is the base for creators who move with purpose, leveraging resilience, speed, and scale to shape the future.
+          <div className="flex flex-col items-center gap-8">
+            <p className="text-[16px] md:text-[18px] font-normal text-white/50 max-w-[640px] leading-relaxed">
+              Powering seamless experiences and real-time connections. EOS is the architecture for creators who move with purpose and scale.
             </p>
 
             {/* CTA Button */}
-            <WaitlistButton variant="white" className="mt-2 scale-110" />
+            <div className="flex flex-col sm:flex-row items-center gap-4">
+              <WaitlistButton variant="white" className="scale-110" />
+              <button className="px-[29px] py-[11px] text-[14px] font-medium text-white/60 hover:text-white transition-colors">
+                View Documentation
+              </button>
+            </div>
           </div>
         </div>
       </div>
